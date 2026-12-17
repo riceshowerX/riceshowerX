@@ -161,7 +161,7 @@ A feature-rich, modern online Markdown editor on Next.js 16, React 19 and TypeSc
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/riceshowerX/riceshowerX/github-metrics/base.svg" alt="GitHub metrics" />
+<img src="https://raw.githubusercontent.com/riceshowerX/riceshowerX/main/github-metrics/base.svg" alt="GitHub metrics" />
 
 </div>
 
@@ -172,9 +172,9 @@ A feature-rich, modern online Markdown editor on Next.js 16, React 19 and TypeSc
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/riceshowerX/riceshowerX/profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/riceshowerX/riceshowerX/profile-snake-contrib/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake animation" src="https://cdn.jsdelivr.net/gh/riceshowerX/riceshowerX/profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/riceshowerX/riceshowerX/main/profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/riceshowerX/riceshowerX/main/profile-snake-contrib/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/riceshowerX/riceshowerX/main/profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 </div>
@@ -186,9 +186,9 @@ A feature-rich, modern online Markdown editor on Next.js 16, React 19 and TypeSc
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/riceshowerX/riceshowerX/profile-3d-contrib/profile-night-rainbow.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/riceshowerX/riceshowerX/profile-3d-contrib/profile-gitblock.svg" />
-  <img alt="3D contribution graph" src="https://cdn.jsdelivr.net/gh/riceshowerX/riceshowerX/profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/riceshowerX/riceshowerX/main/profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/riceshowerX/riceshowerX/main/profile-3d-contrib/profile-gitblock.svg" />
+  <img alt="3D contribution graph" src="https://raw.githubusercontent.com/riceshowerX/riceshowerX/main/profile-3d-contrib/profile-night-rainbow.svg" />
 </picture>
 
 </div>

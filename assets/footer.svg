@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 70" width="800" height="70" role="presentation">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5b6ee1" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#5b6ee1" stop-opacity=".22"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes tw { 0%,100% { opacity:.2 } 50% { opacity:1 } }
+    @keyframes arc { from { stroke-dashoffset: 620 } to { stroke-dashoffset: 0 } }
+    .f0{animation:tw 4.9s ease-in-out -2.7s infinite}
+    .f1{animation:tw 4.8s ease-in-out -5.9s infinite}
+    .f2{animation:tw 4.9s ease-in-out -2.2s infinite}
+    .f3{animation:tw 3.0s ease-in-out -1.4s infinite}
+    .f4{animation:tw 2.9s ease-in-out -1.2s infinite}
+    .f5{animation:tw 4.0s ease-in-out -5.4s infinite}
+    .f6{animation:tw 4.6s ease-in-out -2.9s infinite}
+    .f7{animation:tw 4.1s ease-in-out -4.8s infinite}
+    .f8{animation:tw 2.6s ease-in-out -4.0s infinite}
+    .f9{animation:tw 4.8s ease-in-out -4.7s infinite}
+    .f10{animation:tw 4.4s ease-in-out -2.9s infinite}
+    .f11{animation:tw 2.9s ease-in-out -4.7s infinite}
+    .f12{animation:tw 3.3s ease-in-out -4.8s infinite}
+    .f13{animation:tw 4.9s ease-in-out -2.4s infinite}
+    .f14{animation:tw 3.4s ease-in-out -5.7s infinite}
+    .f15{animation:tw 4.3s ease-in-out -1.0s infinite}
+    .f16{animation:tw 2.7s ease-in-out -0.9s infinite}
+    .f17{animation:tw 4.8s ease-in-out -4.8s infinite}
+    .f18{animation:tw 2.8s ease-in-out -5.0s infinite}
+    .f19{animation:tw 4.9s ease-in-out -3.9s infinite}
+    .f20{animation:tw 3.3s ease-in-out -3.3s infinite}
+    .f21{animation:tw 2.7s ease-in-out -0.1s infinite}
+    .f22{animation:tw 4.9s ease-in-out -3.9s infinite}
+    .f23{animation:tw 3.8s ease-in-out -5.6s infinite}
+    .f24{animation:tw 3.5s ease-in-out -5.2s infinite}
+    .f25{animation:tw 4.5s ease-in-out -1.3s infinite}
+    .f26{animation:tw 3.1s ease-in-out -1.8s infinite}
+    .f27{animation:tw 3.0s ease-in-out -3.5s infinite}
+    .f28{animation:tw 3.1s ease-in-out -2.5s infinite}
+    .f29{animation:tw 2.7s ease-in-out -5.5s infinite}
+    .f30{animation:tw 3.3s ease-in-out -2.7s infinite}
+    .f31{animation:tw 3.9s ease-in-out -5.4s infinite}
+    .f32{animation:tw 3.5s ease-in-out -5.5s infinite}
+    .f33{animation:tw 3.7s ease-in-out -3.2s infinite}
+    .f34{animation:tw 3.8s ease-in-out -0.1s infinite}
+    .f35{animation:tw 3.5s ease-in-out -1.1s infinite}
+    .f36{animation:tw 2.4s ease-in-out -4.8s infinite}
+    .f37{animation:tw 2.8s ease-in-out -2.8s infinite}
+    .f38{animation:tw 4.3s ease-in-out -3.3s infinite}
+    .f39{animation:tw 3.2s ease-in-out -3.1s infinite}
+    .f40{animation:tw 3.8s ease-in-out -4.7s infinite}
+    .f41{animation:tw 2.7s ease-in-out -3.4s infinite}
+    .f42{animation:tw 3.0s ease-in-out -1.7s infinite}
+    .f43{animation:tw 4.4s ease-in-out -3.0s infinite}
+    .f44{animation:tw 3.9s ease-in-out -4.6s infinite}
+    .f45{animation:tw 4.8s ease-in-out -2.7s infinite}
+    .arc { stroke-dasharray: 620; animation: arc 3.2s cubic-bezier(.3,.7,.4,1) .2s both }
+    @media (prefers-reduced-motion: reduce) { .arc, [class^="f"] { animation: none } }
+  </style>
+  <rect width="800" height="70" fill="url(#fade)"/>
+  <circle class="f0" cx="259" cy="11" r="1.19" fill="#fff" opacity="0.34"/><circle class="f1" cx="429" cy="26" r="0.65" fill="#fff" opacity="0.58"/><circle class="f2" cx="30" cy="30" r="0.66" fill="#fff" opacity="0.35"/><circle class="f3" cx="340" cy="58" r="0.71" fill="#fff" opacity="0.42"/><circle class="f4" cx="502" cy="66" r="1.12" fill="#fff" opacity="0.52"/><circle class="f5" cx="781" cy="3" r="1.37" fill="#fff" opacity="0.46"/><circle class="f6" cx="115" cy="8" r="0.88" fill="#fff" opacity="0.75"/><circle class="f7" cx="145" cy="41" r="1.18" fill="#fff" opacity="0.50"/><circle class="f8" cx="438" cy="4" r="0.65" fill="#fff" opacity="0.41"/><circle class="f9" cx="544" cy="30" r="0.88" fill="#fff" opacity="0.62"/><circle class="f10" cx="363" cy="21" r="1.31" fill="#fff" opacity="0.68"/><circle class="f11" cx="195" cy="40" r="1.07" fill="#fff" opacity="0.78"/><circle class="f12" cx="584" cy="20" r="1.48" fill="#fff" opacity="0.36"/><circle class="f13" cx="334" cy="53" r="0.74" fill="#fff" opacity="0.57"/><circle class="f14" cx="31" cy="47" r="1.29" fill="#fff" opacity="0.62"/><circle class="f15" cx="700" cy="22" r="1.23" fill="#fff" opacity="0.63"/><circle class="f16" cx="464" cy="32" r="1.36" fill="#fff" opacity="0.82"/><circle class="f17" cx="379" cy="46" r="0.65" fill="#fff" opacity="0.69"/><circle class="f18" cx="518" cy="70" r="1.34" fill="#fff" opacity="0.46"/><circle class="f19" cx="309" cy="47" r="0.62" fill="#fff" opacity="0.55"/><circle class="f20" cx="134" cy="8" r="0.65" fill="#fff" opacity="0.72"/><circle class="f21" cx="103" cy="17" r="0.95" fill="#fff" opacity="0.78"/><circle class="f22" cx="64" cy="31" r="1.09" fill="#fff" opacity="0.79"/><circle class="f23" cx="655" cy="60" r="0.85" fill="#fff" opacity="0.53"/><circle class="f24" cx="287" cy="62" r="1.46" fill="#fff" opacity="0.38"/><circle class="f25" cx="141" cy="16" r="0.81" fill="#fff" opacity="0.57"/><circle class="f26" cx="471" cy="18" r="0.60" fill="#fff" opacity="0.53"/><circle class="f27" cx="295" cy="40" r="1.46" fill="#fff" opacity="0.68"/><circle class="f28" cx="412" cy="43" r="1.21" fill="#fff" opacity="0.33"/><circle class="f29" cx="720" cy="55" r="1.39" fill="#fff" opacity="0.74"/><circle class="f30" cx="314" cy="28" r="0.69" fill="#fff" opacity="0.65"/><circle class="f31" cx="50" cy="5" r="0.79" fill="#fff" opacity="0.39"/><circle class="f32" cx="272" cy="4" r="0.60" fill="#fff" opacity="0.38"/><circle class="f33" cx="81" cy="25" r="0.62" fill="#fff" opacity="0.78"/><circle class="f34" cx="491" cy="10" r="0.83" fill="#fff" opacity="0.49"/><circle class="f35" cx="291" cy="9" r="1.36" fill="#fff" opacity="0.85"/><circle class="f36" cx="373" cy="34" r="0.68" fill="#fff" opacity="0.36"/><circle class="f37" cx="274" cy="19" r="1.35" fill="#fff" opacity="0.39"/><circle class="f38" cx="18" cy="67" r="1.08" fill="#fff" opacity="0.38"/><circle class="f39" cx="435" cy="2" r="1.08" fill="#fff" opacity="0.84"/><circle class="f40" cx="691" cy="49" r="0.84" fill="#fff" opacity="0.50"/><circle class="f41" cx="134" cy="54" r="1.08" fill="#fff" opacity="0.73"/><circle class="f42" cx="264" cy="16" r="1.33" fill="#fff" opacity="0.84"/><circle class="f43" cx="682" cy="56" r="1.34" fill="#fff" opacity="0.71"/><circle class="f44" cx="181" cy="36" r="0.92" fill="#fff" opacity="0.32"/><circle class="f45" cx="22" cy="20" r="0.83" fill="#fff" opacity="0.68"/>
+  <path class="arc" d="M 40 64 Q 400 -14 760 64" fill="none" stroke="#8f9fe0" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
+</svg>

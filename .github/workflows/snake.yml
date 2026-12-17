@@ -1,0 +1,42 @@
+# 贡献贪吃蛇
+# 由 Platane/snk 把贡献图生成为动画 SVG，并推回 main 分支。
+
+name: Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # 每天 03:00 UTC
+  workflow_dispatch:
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # 生成明暗两套配色，README 里用 <picture> 按 prefers-color-scheme 切换
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/profile-snake-contrib/github-contribution-grid-snake.svg
+            dist/profile-snake-contrib/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Commit & Push
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-snake-contrib
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(snake): 更新贡献贪吃蛇"
+          git push

@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Rice Shower — Planting a sea of stars in words">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#060a1c"/>
+      <stop offset="55%" stop-color="#111942"/>
+      <stop offset="100%" stop-color="#231c58"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#5b6ee1" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#5b6ee1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#5b6ee1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#cfe0ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#cfe0ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shoot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes tw { 0%,100% { opacity: .22 } 50% { opacity: 1 } }
+    @keyframes drift { from { transform: translateX(0) } to { transform: translateX(-60px) } }
+    @keyframes shoot1 { 0%,74% { transform: translate(0,0); opacity: 0 }
+                         76% { opacity: 1 }
+                         86% { transform: translate(-520px,170px); opacity: 0 }
+                         100% { transform: translate(-520px,170px); opacity: 0 } }
+    @keyframes shoot2 { 0%,58% { transform: translate(0,0); opacity: 0 }
+                         60% { opacity: 1 }
+                         70% { transform: translate(-460px,150px); opacity: 0 }
+                         100% { transform: translate(-460px,150px); opacity: 0 } }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: translateY(0) } }
+        .s0{animation:tw 2.78s ease-in-out -0.19s infinite}
+    .s1{animation:tw 3.83s ease-in-out -3.03s infinite}
+    .s2{animation:tw 5.48s ease-in-out -2.71s infinite}
+    .s3{animation:tw 5.27s ease-in-out -0.60s infinite}
+    .s4{animation:tw 4.68s ease-in-out -3.24s infinite}
+    .s5{animation:tw 4.54s ease-in-out -4.44s infinite}
+    .s6{animation:tw 4.48s ease-in-out -3.07s infinite}
+    .s7{animation:tw 4.82s ease-in-out -3.55s infinite}
+    .s8{animation:tw 4.50s ease-in-out -1.55s infinite}
+    .s9{animation:tw 3.12s ease-in-out -3.78s infinite}
+    .s10{animation:tw 2.85s ease-in-out -3.74s infinite}
+    .s11{animation:tw 5.32s ease-in-out -4.26s infinite}
+    .s12{animation:tw 5.11s ease-in-out -3.43s infinite}
+    .s13{animation:tw 5.13s ease-in-out -1.76s infinite}
+    .s14{animation:tw 3.01s ease-in-out -1.81s infinite}
+    .s15{animation:tw 4.98s ease-in-out -4.18s infinite}
+    .s16{animation:tw 2.51s ease-in-out -2.75s infinite}
+    .s17{animation:tw 3.51s ease-in-out -0.56s infinite}
+    .s18{animation:tw 3.30s ease-in-out -1.93s infinite}
+    .s19{animation:tw 3.01s ease-in-out -0.16s infinite}
+    .s20{animation:tw 3.95s ease-in-out -1.17s infinite}
+    .s21{animation:tw 2.61s ease-in-out -3.20s infinite}
+    .s22{animation:tw 3.51s ease-in-out -2.77s infinite}
+    .s23{animation:tw 3.83s ease-in-out -2.53s infinite}
+    .s24{animation:tw 5.40s ease-in-out -1.08s infinite}
+    .s25{animation:tw 4.76s ease-in-out -4.37s infinite}
+    .s26{animation:tw 2.56s ease-in-out -2.38s infinite}
+    .s27{animation:tw 3.40s ease-in-out -4.62s infinite}
+    .s28{animation:tw 4.73s ease-in-out -5.62s infinite}
+    .s29{animation:tw 4.70s ease-in-out -1.36s infinite}
+    .s30{animation:tw 5.23s ease-in-out -0.76s infinite}
+    .s31{animation:tw 5.29s ease-in-out -3.71s infinite}
+    .s32{animation:tw 3.01s ease-in-out -2.30s infinite}
+    .s33{animation:tw 5.48s ease-in-out -1.09s infinite}
+    .s34{animation:tw 3.76s ease-in-out -5.54s infinite}
+    .s35{animation:tw 2.93s ease-in-out -2.63s infinite}
+    .s36{animation:tw 5.08s ease-in-out -4.96s infinite}
+    .s37{animation:tw 5.17s ease-in-out -0.50s infinite}
+    .s38{animation:tw 4.14s ease-in-out -0.13s infinite}
+    .s39{animation:tw 4.87s ease-in-out -2.24s infinite}
+    .s40{animation:tw 2.28s ease-in-out -2.48s infinite}
+    .s41{animation:tw 3.76s ease-in-out -0.11s infinite}
+    .s42{animation:tw 2.73s ease-in-out -0.10s infinite}
+    .s43{animation:tw 5.12s ease-in-out -2.88s infinite}
+    .s44{animation:tw 3.86s ease-in-out -0.54s infinite}
+    .s45{animation:tw 3.39s ease-in-out -4.44s infinite}
+    .s46{animation:tw 5.00s ease-in-out -2.71s infinite}
+    .s47{animation:tw 4.54s ease-in-out -3.17s infinite}
+    .s48{animation:tw 4.58s ease-in-out -5.46s infinite}
+    .s49{animation:tw 4.04s ease-in-out -5.67s infinite}
+    .s50{animation:tw 4.67s ease-in-out -0.05s infinite}
+    .s51{animation:tw 3.59s ease-in-out -1.35s infinite}
+    .s52{animation:tw 4.13s ease-in-out -4.51s infinite}
+    .s53{animation:tw 4.11s ease-in-out -0.98s infinite}
+    .s54{animation:tw 3.28s ease-in-out -0.13s infinite}
+    .s55{animation:tw 4.92s ease-in-out -2.07s infinite}
+    .s56{animation:tw 3.17s ease-in-out -5.23s infinite}
+    .s57{animation:tw 4.76s ease-in-out -5.58s infinite}
+    .s58{animation:tw 3.56s ease-in-out -2.36s infinite}
+    .s59{animation:tw 4.29s ease-in-out -3.17s infinite}
+    .s60{animation:tw 2.54s ease-in-out -2.70s infinite}
+    .s61{animation:tw 2.25s ease-in-out -5.39s infinite}
+    .s62{animation:tw 3.43s ease-in-out -2.46s infinite}
+    .s63{animation:tw 3.60s ease-in-out -0.00s infinite}
+    .s64{animation:tw 5.16s ease-in-out -0.74s infinite}
+    .s65{animation:tw 3.77s ease-in-out -3.81s infinite}
+    .s66{animation:tw 4.74s ease-in-out -0.29s infinite}
+    .s67{animation:tw 3.80s ease-in-out -2.85s infinite}
+    .s68{animation:tw 4.47s ease-in-out -5.08s infinite}
+    .s69{animation:tw 4.69s ease-in-out -5.86s infinite}
+    .s70{animation:tw 4.97s ease-in-out -3.23s infinite}
+    .s71{animation:tw 4.95s ease-in-out -4.78s infinite}
+    .s72{animation:tw 4.37s ease-in-out -0.19s infinite}
+    .s73{animation:tw 4.29s ease-in-out -5.08s infinite}
+    .s74{animation:tw 4.65s ease-in-out -3.56s infinite}
+    .s75{animation:tw 3.79s ease-in-out -1.67s infinite}
+    .s76{animation:tw 4.47s ease-in-out -5.14s infinite}
+    .s77{animation:tw 2.33s ease-in-out -3.36s infinite}
+    .s78{animation:tw 4.41s ease-in-out -5.07s infinite}
+    .s79{animation:tw 3.89s ease-in-out -3.12s infinite}
+    .s80{animation:tw 3.78s ease-in-out -2.13s infinite}
+    .s81{animation:tw 4.80s ease-in-out -3.94s infinite}
+    .s82{animation:tw 2.40s ease-in-out -3.23s infinite}
+    .s83{animation:tw 2.84s ease-in-out -4.62s infinite}
+    .s84{animation:tw 2.81s ease-in-out -2.82s infinite}
+    .s85{animation:tw 4.68s ease-in-out -3.99s infinite}
+    .s86{animation:tw 3.29s ease-in-out -2.26s infinite}
+    .s87{animation:tw 3.85s ease-in-out -3.42s infinite}
+    .s88{animation:tw 3.64s ease-in-out -4.31s infinite}
+    .s89{animation:tw 2.88s ease-in-out -5.14s infinite}
+    .s90{animation:tw 3.11s ease-in-out -0.61s infinite}
+    .s91{animation:tw 4.38s ease-in-out -1.67s infinite}
+    .s92{animation:tw 5.29s ease-in-out -2.94s infinite}
+    .s93{animation:tw 3.64s ease-in-out -0.33s infinite}
+    .s94{animation:tw 2.29s ease-in-out -4.21s infinite}
+    .s95{animation:tw 2.20s ease-in-out -1.56s infinite}
+    .s96{animation:tw 5.22s ease-in-out -0.87s infinite}
+    .s97{animation:tw 3.32s ease-in-out -0.78s infinite}
+    .s98{animation:tw 3.26s ease-in-out -3.89s infinite}
+    .s99{animation:tw 4.58s ease-in-out -1.79s infinite}
+    .s100{animation:tw 3.28s ease-in-out -0.97s infinite}
+    .s101{animation:tw 3.87s ease-in-out -5.62s infinite}
+    .s102{animation:tw 3.98s ease-in-out -2.75s infinite}
+    .s103{animation:tw 3.00s ease-in-out -4.04s infinite}
+    .s104{animation:tw 5.32s ease-in-out -2.66s infinite}
+    .s105{animation:tw 2.89s ease-in-out -0.44s infinite}
+    .s106{animation:tw 4.94s ease-in-out -1.30s infinite}
+    .s107{animation:tw 3.16s ease-in-out -4.24s infinite}
+    .s108{animation:tw 3.06s ease-in-out -0.10s infinite}
+    .s109{animation:tw 5.21s ease-in-out -1.78s infinite}
+    .s110{animation:tw 2.61s ease-in-out -2.52s infinite}
+    .s111{animation:tw 3.75s ease-in-out -1.98s infinite}
+    .s112{animation:tw 2.65s ease-in-out -1.54s infinite}
+    .s113{animation:tw 4.21s ease-in-out -3.63s infinite}
+    .s114{animation:tw 2.96s ease-in-out -1.19s infinite}
+    .s115{animation:tw 2.90s ease-in-out -3.72s infinite}
+    .s116{animation:tw 2.51s ease-in-out -0.17s infinite}
+    .s117{animation:tw 3.05s ease-in-out -5.75s infinite}
+    .s118{animation:tw 2.53s ease-in-out -1.78s infinite}
+    .s119{animation:tw 3.76s ease-in-out -4.57s infinite}
+    .s120{animation:tw 3.68s ease-in-out -4.42s infinite}
+    .s121{animation:tw 2.79s ease-in-out -1.97s infinite}
+    .s122{animation:tw 3.45s ease-in-out -0.68s infinite}
+    .s123{animation:tw 3.38s ease-in-out -4.73s infinite}
+    .s124{animation:tw 3.41s ease-in-out -5.19s infinite}
+    .s125{animation:tw 2.54s ease-in-out -5.58s infinite}
+    .s126{animation:tw 3.15s ease-in-out -0.82s infinite}
+    .s127{animation:tw 3.07s ease-in-out -0.82s infinite}
+    .s128{animation:tw 3.07s ease-in-out -4.38s infinite}
+    .s129{animation:tw 3.52s ease-in-out -3.28s infinite}
+    .s130{animation:tw 3.59s ease-in-out -0.49s infinite}
+    .field { animation: drift 90s linear infinite }
+    .m1 { animation: shoot1 11s ease-in infinite }
+    .m2 { animation: shoot2 17s ease-in infinite }
+    .name { animation: rise .9s cubic-bezier(.2,.7,.3,1) both }
+    .tag { animation: rise .9s cubic-bezier(.2,.7,.3,1) .18s both }
+    .cn { animation: rise .9s cubic-bezier(.2,.7,.3,1) .34s both }
+    @media (prefers-reduced-motion: reduce) {
+      .field, .m1, .m2, .name, .tag, .cn, [class^="s"] { animation: none !important }
+    }
+  </style>
+
+  <rect width="1200" height="340" fill="url(#sky)"/>
+  <ellipse cx="600.0" cy="156" rx="624" ry="211" fill="url(#halo)"/>
+
+  <g class="field">
+        <circle class="s0" cx="99.8" cy="112.1" r="1.33" fill="#fff" opacity="0.51"/>
+    <circle class="s1" cx="386.9" cy="313.4" r="1.20" fill="#fff" opacity="0.55"/>
+    <circle class="s2" cx="326.4" cy="270.7" r="1.14" fill="#fff" opacity="0.41"/>
+    <circle class="s3" cx="301.1" cy="82.6" r="0.67" fill="#fff" opacity="0.66"/>
+    <circle class="s4" cx="289.6" cy="36.5" r="1.13" fill="#fff" opacity="0.48"/>
+    <circle class="s5" cx="812.4" cy="307.1" r="0.86" fill="#fff" opacity="0.62"/>
+    <circle class="s6" cx="675.1" cy="248.8" r="0.80" fill="#fff" opacity="0.74"/>
+    <circle class="s7" cx="512.9" cy="167.0" r="1.20" fill="#fff" opacity="0.85"/>
+    <circle class="s8" cx="563.3" cy="137.5" r="0.84" fill="#fff" opacity="0.49"/>
+    <circle class="s9" cx="577.7" cy="169.3" r="1.00" fill="#fff" opacity="0.45"/>
+    <circle class="s10" cx="116.4" cy="301.0" r="1.27" fill="#fff" opacity="0.76"/>
+    <circle class="s11" cx="17.2" cy="61.0" r="1.31" fill="#fff" opacity="0.81"/>
+    <circle class="s12" cx="482.1" cy="130.0" r="1.09" fill="#fff" opacity="0.45"/>
+    <circle class="s13" cx="326.8" cy="102.8" r="0.94" fill="#fff" opacity="0.61"/>
+    <circle class="s14" cx="682.9" cy="300.2" r="1.15" fill="#fff" opacity="0.45"/>
+    <circle class="s15" cx="725.0" cy="174.9" r="0.67" fill="#fff" opacity="0.70"/>
+    <circle class="s16" cx="137.4" cy="142.7" r="0.73" fill="#fff" opacity="0.76"/>
+    <circle class="s17" cx="424.7" cy="224.1" r="1.06" fill="#fff" opacity="0.38"/>
+    <circle class="s18" cx="487.5" cy="322.4" r="1.25" fill="#fff" opacity="0.73"/>
+    <circle class="s19" cx="491.1" cy="12.9" r="1.18" fill="#fff" opacity="0.66"/>
+    <circle class="s20" cx="696.5" cy="177.0" r="0.75" fill="#fff" opacity="0.74"/>
+    <circle class="s21" cx="535.4" cy="169.4" r="1.01" fill="#fff" opacity="0.81"/>
+    <circle class="s22" cx="1195.3" cy="75.2" r="0.82" fill="#fff" opacity="0.66"/>
+    <circle class="s23" cx="399.9" cy="223.8" r="1.15" fill="#fff" opacity="0.78"/>
+    <circle class="s24" cx="1156.8" cy="4.6" r="0.92" fill="#fff" opacity="0.54"/>
+    <circle class="s25" cx="816.5" cy="238.6" r="0.60" fill="#fff" opacity="0.78"/>
+    <circle class="s26" cx="446.5" cy="262.0" r="1.23" fill="#fff" opacity="0.84"/>
+    <circle class="s27" cx="1005.3" cy="70.5" r="0.75" fill="#fff" opacity="0.65"/>
+    <circle class="s28" cx="282.7" cy="56.1" r="1.05" fill="#fff" opacity="0.65"/>
+    <circle class="s29" cx="345.7" cy="122.6" r="1.10" fill="#fff" opacity="0.56"/>
+    <circle class="s30" cx="455.5" cy="8.7" r="0.55" fill="#fff" opacity="0.88"/>
+    <circle class="s31" cx="982.1" cy="289.9" r="0.95" fill="#fff" opacity="0.57"/>
+    <circle class="s32" cx="309.8" cy="233.4" r="1.38" fill="#fff" opacity="0.65"/>
+    <circle class="s33" cx="733.9" cy="78.5" r="1.13" fill="#fff" opacity="0.47"/>
+    <circle class="s34" cx="1049.6" cy="270.2" r="1.16" fill="#fff" opacity="0.57"/>
+    <circle class="s35" cx="1156.6" cy="162.2" r="1.40" fill="#fff" opacity="0.67"/>
+    <circle class="s36" cx="129.1" cy="315.3" r="0.82" fill="#fff" opacity="0.90"/>
+    <circle class="s37" cx="944.2" cy="233.1" r="0.80" fill="#fff" opacity="0.70"/>
+    <circle class="s38" cx="1133.0" cy="54.1" r="1.10" fill="#fff" opacity="0.41"/>
+    <circle class="s39" cx="338.4" cy="280.3" r="1.38" fill="#fff" opacity="0.61"/>
+    <circle class="s40" cx="900.6" cy="92.2" r="0.55" fill="#fff" opacity="0.57"/>
+    <circle class="s41" cx="838.1" cy="307.0" r="1.16" fill="#fff" opacity="0.39"/>
+    <circle class="s42" cx="912.4" cy="5.6" r="0.87" fill="#fff" opacity="0.80"/>
+    <circle class="s43" cx="994.7" cy="78.1" r="0.77" fill="#fff" opacity="0.43"/>
+    <circle class="s44" cx="1107.5" cy="39.5" r="0.89" fill="#fff" opacity="0.82"/>
+    <circle class="s45" cx="967.8" cy="133.5" r="1.09" fill="#fff" opacity="0.64"/>
+    <circle class="s46" cx="613.4" cy="205.4" r="0.71" fill="#fff" opacity="0.84"/>
+    <circle class="s47" cx="1180.4" cy="135.3" r="1.02" fill="#fff" opacity="0.47"/>
+    <circle class="s48" cx="1080.8" cy="121.5" r="1.32" fill="#fff" opacity="0.83"/>
+    <circle class="s49" cx="175.0" cy="229.5" r="1.05" fill="#fff" opacity="0.45"/>
+    <circle class="s50" cx="1135.0" cy="259.3" r="1.31" fill="#fff" opacity="0.58"/>
+    <circle class="s51" cx="1070.1" cy="172.2" r="0.64" fill="#fff" opacity="0.59"/>
+    <circle class="s52" cx="302.9" cy="50.0" r="0.59" fill="#fff" opacity="0.36"/>
+    <circle class="s53" cx="297.0" cy="37.9" r="1.11" fill="#fff" opacity="0.80"/>
+    <circle class="s54" cx="119.5" cy="34.1" r="0.97" fill="#fff" opacity="0.85"/>
+    <circle class="s55" cx="304.0" cy="68.5" r="0.75" fill="#fff" opacity="0.45"/>
+    <circle class="s56" cx="273.7" cy="335.9" r="1.17" fill="#fff" opacity="0.36"/>
+    <circle class="s57" cx="750.9" cy="189.6" r="0.55" fill="#fff" opacity="0.51"/>
+    <circle class="s58" cx="275.2" cy="101.8" r="0.50" fill="#fff" opacity="0.46"/>
+    <circle class="s59" cx="1126.4" cy="13.2" r="0.73" fill="#fff" opacity="0.65"/>
+    <circle class="s60" cx="1030.7" cy="31.7" r="0.69" fill="#fff" opacity="0.64"/>
+    <circle class="s61" cx="638.2" cy="291.3" r="0.78" fill="#fff" opacity="0.73"/>
+    <circle class="s62" cx="360.1" cy="273.7" r="1.24" fill="#fff" opacity="0.45"/>
+    <circle class="s63" cx="344.7" cy="304.2" r="0.69" fill="#fff" opacity="0.54"/>
+    <circle class="s64" cx="776.9" cy="309.6" r="1.31" fill="#fff" opacity="0.58"/>
+    <circle class="s65" cx="1076.1" cy="83.9" r="0.73" fill="#fff" opacity="0.35"/>
+    <circle class="s66" cx="47.2" cy="300.1" r="0.83" fill="#fff" opacity="0.36"/>
+    <circle class="s67" cx="319.3" cy="188.0" r="0.51" fill="#fff" opacity="0.64"/>
+    <circle class="s68" cx="244.9" cy="213.7" r="0.66" fill="#fff" opacity="0.53"/>
+    <circle class="s69" cx="662.6" cy="205.8" r="0.70" fill="#fff" opacity="0.35"/>
+    <circle class="s70" cx="744.5" cy="167.0" r="1.07" fill="#fff" opacity="0.45"/>
+    <circle class="s71" cx="755.0" cy="78.2" r="1.25" fill="#fff" opacity="0.47"/>
+    <circle class="s72" cx="485.0" cy="229.3" r="0.55" fill="#fff" opacity="0.57"/>
+    <circle class="s73" cx="949.1" cy="328.8" r="0.94" fill="#fff" opacity="0.40"/>
+    <circle class="s74" cx="497.8" cy="211.1" r="1.36" fill="#fff" opacity="0.78"/>
+    <circle class="s75" cx="531.4" cy="165.3" r="1.34" fill="#fff" opacity="0.73"/>
+    <circle class="s76" cx="484.8" cy="330.1" r="1.18" fill="#fff" opacity="0.81"/>
+    <circle class="s77" cx="1129.6" cy="123.4" r="0.67" fill="#fff" opacity="0.49"/>
+    <circle class="s78" cx="401.6" cy="233.1" r="0.94" fill="#fff" opacity="0.89"/>
+    <circle class="s79" cx="43.2" cy="271.7" r="1.24" fill="#fff" opacity="0.81"/>
+    <circle class="s80" cx="1087.4" cy="90.1" r="1.14" fill="#fff" opacity="0.62"/>
+    <circle class="s81" cx="760.1" cy="203.1" r="0.84" fill="#fff" opacity="0.56"/>
+    <circle class="s82" cx="526.9" cy="292.6" r="1.34" fill="#fff" opacity="0.61"/>
+    <circle class="s83" cx="80.0" cy="245.8" r="0.80" fill="#fff" opacity="0.75"/>
+    <circle class="s84" cx="865.0" cy="87.0" r="0.73" fill="#fff" opacity="0.85"/>
+    <circle class="s85" cx="891.8" cy="38.9" r="0.57" fill="#fff" opacity="0.61"/>
+    <circle class="s86" cx="602.4" cy="234.9" r="0.99" fill="#fff" opacity="0.40"/>
+    <circle class="s87" cx="774.3" cy="115.7" r="1.31" fill="#fff" opacity="0.87"/>
+    <circle class="s88" cx="748.3" cy="29.1" r="0.52" fill="#fff" opacity="0.55"/>
+    <circle class="s89" cx="252.9" cy="242.8" r="1.27" fill="#fff" opacity="0.43"/>
+    <circle class="s90" cx="632.7" cy="261.6" r="1.27" fill="#fff" opacity="0.65"/>
+    <circle class="s91" cx="136.0" cy="151.2" r="0.55" fill="#fff" opacity="0.61"/>
+    <circle class="s92" cx="958.1" cy="132.4" r="1.15" fill="#fff" opacity="0.71"/>
+    <circle class="s93" cx="951.8" cy="170.0" r="1.12" fill="#fff" opacity="0.84"/>
+    <circle class="s94" cx="1165.2" cy="222.2" r="0.92" fill="#fff" opacity="0.89"/>
+    <circle class="s95" cx="750.5" cy="285.3" r="1.04" fill="#fff" opacity="0.43"/>
+    <circle class="s96" cx="37.5" cy="13.6" r="0.66" fill="#fff" opacity="0.89"/>
+    <circle class="s97" cx="597.7" cy="239.6" r="0.50" fill="#fff" opacity="0.54"/>
+    <circle class="s98" cx="422.1" cy="217.9" r="0.59" fill="#fff" opacity="0.48"/>
+    <circle class="s99" cx="1127.2" cy="108.8" r="0.56" fill="#fff" opacity="0.81"/>
+    <circle class="s100" cx="199.4" cy="85.6" r="1.05" fill="#fff" opacity="0.65"/>
+    <circle class="s101" cx="905.4" cy="95.4" r="1.18" fill="#fff" opacity="0.77"/>
+    <circle class="s102" cx="258.7" cy="34.9" r="1.10" fill="#fff" opacity="0.74"/>
+    <circle class="s103" cx="518.3" cy="239.9" r="1.39" fill="#fff" opacity="0.39"/>
+    <circle class="s104" cx="916.1" cy="168.6" r="1.17" fill="#fff" opacity="0.76"/>
+    <circle class="s105" cx="1161.6" cy="124.1" r="1.39" fill="#fff" opacity="0.73"/>
+    <circle class="s106" cx="987.5" cy="192.7" r="0.62" fill="#fff" opacity="0.79"/>
+    <circle class="s107" cx="1164.3" cy="311.6" r="1.20" fill="#fff" opacity="0.38"/>
+    <circle class="s108" cx="422.2" cy="130.2" r="0.59" fill="#fff" opacity="0.73"/>
+    <circle class="s109" cx="160.1" cy="315.3" r="0.77" fill="#fff" opacity="0.76"/>
+    <circle class="s110" cx="519.6" cy="202.4" r="1.92" fill="#fff" opacity="0.98"/>
+    <circle class="s111" cx="592.4" cy="45.9" r="2.08" fill="#fff" opacity="0.79"/>
+    <circle class="s112" cx="443.3" cy="149.3" r="1.70" fill="#fff" opacity="0.99"/>
+    <circle class="s113" cx="1175.6" cy="24.5" r="1.96" fill="#fff" opacity="0.84"/>
+    <circle class="s114" cx="303.8" cy="202.7" r="1.70" fill="#fff" opacity="0.87"/>
+    <circle class="s115" cx="343.3" cy="308.4" r="1.68" fill="#fff" opacity="0.62"/>
+    <circle class="s116" cx="941.4" cy="287.5" r="2.11" fill="#fff" opacity="0.65"/>
+    <circle class="s117" cx="84.0" cy="26.8" r="1.70" fill="#fff" opacity="0.86"/>
+    <circle class="s118" cx="824.9" cy="241.5" r="1.90" fill="#fff" opacity="0.72"/>
+    <circle class="s119" cx="513.0" cy="228.7" r="1.96" fill="#fff" opacity="0.63"/>
+    <circle class="s120" cx="899.3" cy="160.1" r="2.05" fill="#fff" opacity="0.66"/>
+    <circle class="s121" cx="83.6" cy="232.0" r="2.07" fill="#fff" opacity="0.94"/>
+    <circle class="s122" cx="393.1" cy="87.8" r="1.69" fill="#fff" opacity="0.84"/>
+    <circle class="s123" cx="892.5" cy="97.5" r="2.14" fill="#fff" opacity="0.75"/>
+    <circle class="s124" cx="963.1" cy="172.0" r="1.80" fill="#fff" opacity="0.64"/>
+    <circle class="s125" cx="533.2" cy="181.5" r="1.86" fill="#fff" opacity="0.80"/>
+    <g class="s126" opacity="1"><circle cx="776.4" cy="186.6" r="8.3" fill="url(#glow)"/><path d="M763.0 186.6L789.7 186.6M776.4 173.3L776.4 200.0" stroke="#fff" stroke-width="0.9" stroke-linecap="round" opacity="0.75"/><circle cx="776.4" cy="186.6" r="3.2" fill="#fff"/></g>
+    <g class="s127" opacity="1"><circle cx="519.9" cy="108.8" r="8.3" fill="url(#glow)"/><path d="M506.5 108.8L533.3 108.8M519.9 95.3L519.9 122.2" stroke="#fff" stroke-width="0.9" stroke-linecap="round" opacity="0.75"/><circle cx="519.9" cy="108.8" r="3.2" fill="#fff"/></g>
+    <g class="s128" opacity="1"><circle cx="1133.3" cy="105.8" r="8.5" fill="url(#glow)"/><path d="M1119.6 105.8L1147.0 105.8M1133.3 92.1L1133.3 119.5" stroke="#fff" stroke-width="0.9" stroke-linecap="round" opacity="0.75"/><circle cx="1133.3" cy="105.8" r="3.3" fill="#fff"/></g>
+    <g class="s129" opacity="1"><circle cx="369.8" cy="189.2" r="8.7" fill="url(#glow)"/><path d="M355.7 189.2L383.8 189.2M369.8 175.2L369.8 203.2" stroke="#fff" stroke-width="0.9" stroke-linecap="round" opacity="0.75"/><circle cx="369.8" cy="189.2" r="3.3" fill="#fff"/></g>
+    <g class="s130" opacity="1"><circle cx="146.9" cy="89.8" r="7.4" fill="url(#glow)"/><path d="M134.9 89.8L158.9 89.8M146.9 77.8L146.9 101.8" stroke="#fff" stroke-width="0.9" stroke-linecap="round" opacity="0.75"/><circle cx="146.9" cy="89.8" r="2.9" fill="#fff"/></g>
+  </g>
+
+  <g class="m1"><rect x="980" y="30" width="130" height="2" rx="1" fill="url(#shoot)" transform="rotate(-18 980 30)"/></g>
+  <g class="m2"><rect x="700" y="70" width="110" height="1.8" rx="0.9" fill="url(#shoot)" transform="rotate(-18 700 70)"/></g>
+
+  <g text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif">
+    <text class="name" x="600.0" y="158" font-size="66" font-weight="700" letter-spacing="3" fill="#ffffff" filter="url(#soft)">Rice Shower</text>
+    <text class="tag" x="600.0" y="202" font-size="19" letter-spacing="4.5" fill="#a9bcff" opacity=".95">PLANTING A SEA OF STARS IN WORDS</text>
+    <text class="cn" x="600.0" y="242" font-size="17" letter-spacing="6" fill="#8f9fe0" opacity=".85">在文字里种一片星海</text>
+  </g>
+</svg>

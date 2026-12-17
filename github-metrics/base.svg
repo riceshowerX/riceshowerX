@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="运行 Actions → GitHub Metrics 后替换">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1026"/><stop offset="100%" stop-color="#1c1a4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="300" rx="14" fill="url(#g)"/>
+  <rect x="1" y="1" width="878" height="298" rx="13" fill="none" stroke="#e8ecff" stroke-opacity=".18"/>
+  <g text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="440.0" y="144.0" font-size="19" font-weight="600" fill="#e8ecff">⏳ 等待生成</text>
+    <text x="440.0" y="170.0" font-size="13" fill="#e8ecff" opacity=".62">运行 Actions → GitHub Metrics 后替换</text>
+  </g>
+</svg>

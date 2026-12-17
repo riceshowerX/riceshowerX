@@ -1,0 +1,53 @@
+# GitHub Metrics
+# 由 lowlighter/metrics 生成 SVG 并提交进仓库 —— 自托管，不受第三方卡片服务限流。
+# 文档：https://github.com/lowlighter/metrics
+
+name: GitHub Metrics
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # 每天 03:00 UTC
+  workflow_dispatch:
+
+concurrency:
+  group: metrics
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      # 基础面板：头部 / 活动 / 社区 / 仓库
+      - name: Base metrics
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics/base.svg
+          # 默认用自带的 GITHUB_TOKEN（开箱即用，无需配置 secret）。
+          # 若想启用 traffic / gists / starlists 等需要更高权限的插件，
+          # 可在仓库 Settings → Secrets 里加一个名为 METRICS_TOKEN 的 PAT
+          # （只需 public_repo 范围），再把下面这行改成 secrets.METRICS_TOKEN
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          config_timezone: Asia/Shanghai
+          base: "header, activity, community, repositories"
+          plugin_lines: yes
+          plugin_introduction: yes
+
+      - name: Commit & Push
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A github-metrics
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(metrics): 更新 GitHub 指标"
+          git push

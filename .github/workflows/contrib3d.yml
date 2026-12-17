@@ -1,0 +1,40 @@
+# 3D 贡献图
+# 由 yoshi389111/github-profile-3d-contrib 生成分年/分季的 3D 贡献图 SVG。
+
+name: 3D Contribution Graph
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # 每天 03:00 UTC
+  workflow_dispatch:
+
+concurrency:
+  group: contrib3d
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit & Push
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-3d-contrib
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(3d-contrib): 更新 3D 贡献图"
+          git push

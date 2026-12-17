@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-label="运行 Actions → 3D Contribution Graph 后替换">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f8ff"/><stop offset="100%" stop-color="#e6ebff"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="320" rx="14" fill="url(#g)"/>
+  <rect x="1" y="1" width="878" height="318" rx="13" fill="none" stroke="#1b2145" stroke-opacity=".18"/>
+  <g text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="440.0" y="154.0" font-size="19" font-weight="600" fill="#1b2145">⏳ 等待生成</text>
+    <text x="440.0" y="180.0" font-size="13" fill="#1b2145" opacity=".62">运行 Actions → 3D Contribution Graph 后替换</text>
+  </g>
+</svg>

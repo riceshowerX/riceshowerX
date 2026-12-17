@@ -20,14 +20,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # 必须先 checkout：后续 Commit & Push 依赖工作目录是 git 仓库
+      # （首次运行报 "fatal: not in a git directory" 就是漏了这一步）
+      - uses: actions/checkout@v4
+
       # 生成明暗两套配色，README 里用 <picture> 按 prefers-color-scheme 切换
+      # 注意 outputs 直接写到仓库根下的 profile-snake-contrib/，
+      # 与下方 git add 的路径一致（早期版本写到 dist/ 导致 add 不到文件）
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/profile-snake-contrib/github-contribution-grid-snake.svg
-            dist/profile-snake-contrib/github-contribution-grid-snake-dark.svg?palette=github-dark
+            profile-snake-contrib/github-contribution-grid-snake.svg
+            profile-snake-contrib/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Commit & Push
         run: |

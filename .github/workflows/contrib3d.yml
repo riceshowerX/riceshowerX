@@ -8,9 +8,12 @@ on:
     - cron: "0 3 * * *"   # 每天 03:00 UTC
   workflow_dispatch:
 
+# 三个 workflow 共用同一个并发组 -> 串行执行。
+# 否则它们会同时 push，把 main 推前，导致后到者 non-fast-forward 被拒
+# （Ruleset 保留了 non_fast_forward，禁止强推，git 无法自行解决）。
 concurrency:
-  group: contrib3d
-  cancel-in-progress: true
+  group: profile-generated-assets
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -39,4 +42,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore(3d-contrib): 更新 3D 贡献图"
+          git pull --rebase "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" main
           git push "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" HEAD:main

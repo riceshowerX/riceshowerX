@@ -28,19 +28,33 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: github-metrics/base.svg
-          # 默认用自带的 GITHUB_TOKEN（开箱即用，无需配置 secret）。
-          # 若想启用 traffic / gists / starlists 等需要更高权限的插件，
-          # 可在仓库 Settings → Secrets 里加一个名为 METRICS_TOKEN 的 PAT
-          # （只需 public_repo 范围），再把下面这行改成 secrets.METRICS_TOKEN
+          # 生成阶段用自带的 GITHUB_TOKEN 即可（读公开数据）。
+          # 想要 traffic / gists 等需要更高权限的插件，可换成 secrets.PROFILE_TOKEN。
           token: ${{ secrets.GITHUB_TOKEN }}
           user: ${{ github.repository_owner }}
           template: classic
           config_timezone: Asia/Shanghai
           base: "header, activity, community, repositories"
-          plugin_lines: yes
           plugin_introduction: yes
+          # plugin_lines: yes   # 会遍历分析所有仓库，实测首次运行超过 15 分钟被超时终止；
+          #                     # 确认基础面板正常后想加再取消注释。
+
+      # main 受 Ruleset 保护，GITHUB_TOKEN 无权推送 —— 必须用 PAT secret
+      - name: Check PROFILE_TOKEN
+        env:
+          TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error::缺少 secret PROFILE_TOKEN。"
+            echo "::error::本仓库 main 受 Ruleset 保护（仅 RepositoryRole 可绕过），"
+            echo "::error::GitHub Actions 的 GITHUB_TOKEN 无权推送。"
+            echo "::error::请创建细粒度 PAT（仅本仓库 + Contents 读写）并添加为仓库 secret PROFILE_TOKEN。"
+            exit 1
+          fi
 
       - name: Commit & Push
+        env:
+          TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -50,4 +64,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore(metrics): 更新 GitHub 指标"
-          git push
+          git push "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" HEAD:main

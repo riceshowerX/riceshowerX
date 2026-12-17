@@ -35,7 +35,22 @@ jobs:
             profile-snake-contrib/github-contribution-grid-snake.svg
             profile-snake-contrib/github-contribution-grid-snake-dark.svg?palette=github-dark
 
+      # main 受 Ruleset 保护，GITHUB_TOKEN 无权推送 —— 必须用 PAT secret
+      - name: Check PROFILE_TOKEN
+        env:
+          TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error::缺少 secret PROFILE_TOKEN。"
+            echo "::error::本仓库 main 受 Ruleset 保护（仅 RepositoryRole 可绕过），"
+            echo "::error::GitHub Actions 的 GITHUB_TOKEN 无权推送。"
+            echo "::error::请创建细粒度 PAT（仅本仓库 + Contents 读写）并添加为仓库 secret PROFILE_TOKEN。"
+            exit 1
+          fi
+
       - name: Commit & Push
+        env:
+          TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -45,4 +60,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore(snake): 更新贡献贪吃蛇"
-          git push
+          git push "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" HEAD:main

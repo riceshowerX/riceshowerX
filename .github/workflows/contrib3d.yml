@@ -27,7 +27,22 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      # main 受 Ruleset 保护，GITHUB_TOKEN 无权推送 —— 必须用 PAT secret
+      - name: Check PROFILE_TOKEN
+        env:
+          TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error::缺少 secret PROFILE_TOKEN。"
+            echo "::error::本仓库 main 受 Ruleset 保护（仅 RepositoryRole 可绕过），"
+            echo "::error::GitHub Actions 的 GITHUB_TOKEN 无权推送。"
+            echo "::error::请创建细粒度 PAT（仅本仓库 + Contents 读写）并添加为仓库 secret PROFILE_TOKEN。"
+            exit 1
+          fi
+
       - name: Commit & Push
+        env:
+          TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -37,4 +52,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore(3d-contrib): 更新 3D 贡献图"
-          git push
+          git push "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" HEAD:main
